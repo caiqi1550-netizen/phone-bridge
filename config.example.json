@@ -1,0 +1,11 @@
+{
+  "listenPort": 47712,
+  "wakeUrl": "http://127.0.0.1:47711/wake",
+  "onebotApi": "http://127.0.0.1:3000",
+  "notify": { "start": false, "reply": true, "end": true, "error": true },
+  "maxChars": 1200,
+  "identities": [
+    { "label": "main", "qq": "10000001", "sessionId": "session-main" },
+    { "label": "alt",  "qq": "10000002", "sessionId": "session-alt"  }
+  ]
+}
